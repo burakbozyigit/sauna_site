@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ruddy Baar — after midnight, every night. Tallinn's dive bar & afterparty spot at Sauna 1." />
+  <title>Ruddy Baar | Tallinn</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="lang-en">
+
+  <!-- NAVIGATION -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+
+      <a class="nav-logo" href="#" onclick="showPage('home'); return false;">
+        Ruddy <span>Baar</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li>
+          <a href="#home" data-page="home" onclick="showPage('home'); return false;" class="active">
+            <span data-lang="en">Home</span>
+            <span data-lang="et">Avaleht</span>
+            <span data-lang="ru">Главная</span>
+          </a>
+        </li>
+        <li>
+          <a href="#menu" data-page="menu" onclick="showPage('menu'); return false;">
+            <span data-lang="en">Menu</span>
+            <span data-lang="et">Menüü</span>
+            <span data-lang="ru">Меню</span>
+          </a>
+        </li>
+        <li>
+          <a href="#gallery" data-page="gallery" onclick="showPage('gallery'); return false;">
+            <span data-lang="en">Gallery</span>
+            <span data-lang="et">Galerii</span>
+            <span data-lang="ru">Галерея</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" data-page="contact" onclick="showPage('contact'); return false;">
+            <span data-lang="en">Contact</span>
+            <span data-lang="et">Kontakt</span>
+            <span data-lang="ru">Контакт</span>
+          </a>
+        </li>
+        <li>
+          <div class="lang-switcher" role="group" aria-label="Language selector">
+            <button class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+            <button class="lang-btn" data-lang="et" onclick="setLanguage('et')">ET</button>
+            <button class="lang-btn" data-lang="ru" onclick="setLanguage('ru')">RU</button>
+          </div>
+        </li>
+      </ul>
+
+      <div class="lang-switcher" id="desktop-lang" role="group" aria-label="Language selector">
+        <button class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+        <button class="lang-btn" data-lang="et" onclick="setLanguage('et')">ET</button>
+        <button class="lang-btn" data-lang="ru" onclick="setLanguage('ru')">RU</button>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleMobileNav()">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- ============================================================
+       HOME PAGE
+       ============================================================ -->
+  <article id="page-home" class="page active">
+
+    <section class="hero" aria-label="Hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+
+        <p class="hero-time">
+          <span data-lang="en">Sauna 1 · Tallinn · Open from 21:00</span>
+          <span data-lang="et">Sauna 1 · Tallinn · Avatud alates 21:00</span>
+          <span data-lang="ru">Sauna 1 · Таллин · Открыто с 21:00</span>
+        </p>
+
+        <h1 class="hero-title">
+          <span data-lang="en">RUDDY<span class="amber">BAAR</span></span>
+          <span data-lang="et">RUDDY<span class="amber">BAAR</span></span>
+          <span data-lang="ru">RUDDY<span class="amber">BAAR</span></span>
+        </h1>
+
+        <div class="hero-divider">
+          <span>
+            <span data-lang="en">after midnight, every night</span>
+            <span data-lang="et">after midnight, every night</span>
+            <span data-lang="ru">after midnight, every night</span>
+          </span>
+        </div>
+
+        <p class="hero-tagline">
+          <span data-lang="en">No pretense. No dress code. Just cold drinks and good people.</span>
+          <span data-lang="et">Ilma loosungiteta. Ilma riietumiseeskirjata. Lihtsalt külmad joogid ja head inimesed.</span>
+          <span data-lang="ru">Без притворства. Без дресс-кода. Просто холодные напитки и хорошие люди.</span>
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="showPage('contact')">
+            <span data-lang="en">Find Us</span>
+            <span data-lang="et">Leia meid</span>
+            <span data-lang="ru">Как нас найти</span>
+          </button>
+          <button class="btn btn-outline" onclick="showPage('menu')">
+            <span data-lang="en">See the Menu</span>
+            <span data-lang="et">Vaata menüüd</span>
+            <span data-lang="ru">Смотреть меню</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Vibe Section -->
+    <section class="section" aria-labelledby="vibe-title">
+      <div class="section-header">
+        <p class="section-label">
+          <span data-lang="en">The place</span>
+          <span data-lang="et">Koht</span>
+          <span data-lang="ru">Место</span>
+        </p>
+        <h2 class="section-title" id="vibe-title">
+          <span data-lang="en">What to Expect</span>
+          <span data-lang="et">Mida oodata</span>
+          <span data-lang="ru">Чего ожидать</span>
+        </h2>
+      </div>
+
+      <ul class="vibe-grid" role="list">
+        <li class="vibe-card">
+          <div class="vibe-icon" aria-hidden="true">🥃</div>
+          <h3 class="vibe-title">
+            <span data-lang="en">Honest Drinks</span>
+            <span data-lang="et">Ausad joogid</span>
+            <span data-lang="ru">Честные напитки</span>
+          </h3>
+          <p class="vibe-text">
+            <span data-lang="en">Cold beer, strong pours, fair prices. No nonsense, no fancy garnishes.</span>
+            <span data-lang="et">Külm õlu, tugevad joogid, ausad hinnad. Ilma jama ja uhkete kaunistusteta.</span>
+            <span data-lang="ru">Холодное пиво, крепкие напитки, честные цены. Никаких излишеств.</span>
+          </p>
+        </li>
+        <li class="vibe-card">
+          <div class="vibe-icon" aria-hidden="true">🌙</div>
+          <h3 class="vibe-title">
+            <span data-lang="en">Late Nights</span>
+            <span data-lang="et">Hilisõhtud</span>
+            <span data-lang="ru">Поздние ночи</span>
+          </h3>
+          <p class="vibe-text">
+            <span data-lang="en">Things get good after midnight. This is where the night ends up — and where it really begins.</span>
+            <span data-lang="et">Pärast südaööd läheb asi huvitavaks. Siia jõuab öö lõpuks — ja siit saab see tegelikult alguse.</span>
+            <span data-lang="ru">После полуночи становится по-настоящему интересно. Сюда приходит ночь — и здесь она начинается.</span>
+          </p>
+        </li>
+        <li class="vibe-card">
+          <div class="vibe-icon" aria-hidden="true">🎵</div>
+          <h3 class="vibe-title">
+            <span data-lang="en">The Music</span>
+            <span data-lang="et">Muusika</span>
+            <span data-lang="ru">Музыка</span>
+          </h3>
+          <p class="vibe-text">
+            <span data-lang="en">Whatever's on is good. Loud enough to feel it, quiet enough to talk.</span>
+            <span data-lang="et">Mis iganes mängib, on hea. Piisavalt vali, et tunda, piisavalt vaikne, et rääkida.</span>
+            <span data-lang="ru">Что бы ни играло — это хорошо. Достаточно громко, чтобы чувствовать. Достаточно тихо, чтобы говорить.</span>
+          </p>
+        </li>
+        <li class="vibe-card">
+          <div class="vibe-icon" aria-hidden="true">📍</div>
+          <h3 class="vibe-title">
+            <span data-lang="en">Old Town</span>
+            <span data-lang="et">Vanalinn</span>
+            <span data-lang="ru">Старый город</span>
+          </h3>
+          <p class="vibe-text">
+            <span data-lang="en">Right in the heart of Tallinn. Easy to find, hard to leave.</span>
+            <span data-lang="et">Tallinna südames. Lihtne leida, raske lahkuda.</span>
+            <span data-lang="ru">В самом сердце Таллина. Легко найти, трудно уйти.</span>
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Afterparty Banner -->
+    <section class="section" aria-labelledby="afterparty-title">
+      <div class="latenight-banner">
+        <div>
+          <h2 id="afterparty-title">
+            <span data-lang="en">Private Events & Buyouts</span>
+            <span data-lang="et">Eraüritused &amp; rentimised</span>
+            <span data-lang="ru">Частные мероприятия &amp; аренда</span>
+          </h2>
+          <p>
+            <span data-lang="en">Want the whole place for your afterparty? We make it happen. Get in touch.</span>
+            <span data-lang="et">Tahad kogu koha oma afterparty jaoks? Me korraldame selle ära. Võta ühendust.</span>
+            <span data-lang="ru">Хочешь весь бар для своей вечеринки? Мы всё организуем. Напиши нам.</span>
+          </p>
+        </div>
+        <button class="btn btn-primary" onclick="showPage('contact')">
+          <span data-lang="en">Get in Touch</span>
+          <span data-lang="et">Võta ühendust</span>
+          <span data-lang="ru">Написать нам</span>
+        </button>
+      </div>
+    </section>
+
+  </article>
+
+  <!-- ============================================================
+       MENU PAGE
+       ============================================================ -->
+  <article id="page-menu" class="page">
+    <div class="section">
+      <header class="section-header">
+        <p class="section-label">
+          <span data-lang="en">Drinks</span>
+          <span data-lang="et">Joogid</span>
+          <span data-lang="ru">Напитки</span>
+        </p>
+        <h2 class="section-title">
+          <span data-lang="en">The Menu</span>
+          <span data-lang="et">Menüü</span>
+          <span data-lang="ru">Меню</span>
+        </h2>
+        <p class="section-desc">
+          <span data-lang="en">All prices include VAT.</span>
+          <span data-lang="et">Kõik hinnad sisaldavad käibemaksu.</span>
+          <span data-lang="ru">Все цены включают НДС.</span>
+        </p>
+      </header>
+
+      <nav class="menu-categories" aria-label="Menu categories">
+        <button class="cat-btn active" data-cat="all" onclick="filterMenu('all')">
+          <span data-lang="en">All</span><span data-lang="et">Kõik</span><span data-lang="ru">Все</span>
+        </button>
+        <button class="cat-btn" data-cat="beer" onclick="filterMenu('beer')">
+          <span data-lang="en">Beer</span><span data-lang="et">Õlu</span><span data-lang="ru">Пиво</span>
+        </button>
+        <button class="cat-btn" data-cat="spirits" onclick="filterMenu('spirits')">
+          <span data-lang="en">Spirits</span><span data-lang="et">Kangejoogid</span><span data-lang="ru">Крепкие</span>
+        </button>
+        <button class="cat-btn" data-cat="shots" onclick="filterMenu('shots')">
+          <span data-lang="en">Shots</span><span data-lang="et">Shotid</span><span data-lang="ru">Шоты</span>
+        </button>
+        <button class="cat-btn" data-cat="wine" onclick="filterMenu('wine')">
+          <span data-lang="en">Wine</span><span data-lang="et">Vein</span><span data-lang="ru">Вино</span>
+        </button>
+        <button class="cat-btn" data-cat="soft" onclick="filterMenu('soft')">
+          <span data-lang="en">Soft Drinks</span><span data-lang="et">Karastusjoogid</span><span data-lang="ru">Безалкогольные</span>
+        </button>
+      </nav>
+
+      <ul class="menu-grid" role="list">
+
+        <!-- Beer -->
+        <li class="menu-item" data-cat="beer">
+          <div class="menu-item-info">
+            <h3>Heineken</h3>
+            <p>0.5L <span data-lang="en">draft</span><span data-lang="et">vaadi</span><span data-lang="ru">разливное</span></p>
+          </div>
+          <span class="menu-item-price">5€</span>
+        </li>
+        <li class="menu-item" data-cat="beer">
+          <div class="menu-item-info">
+            <h3>Tanker Lager</h3>
+            <p>0.5L <span data-lang="en">draft</span><span data-lang="et">vaadi</span><span data-lang="ru">разливное</span></p>
+          </div>
+          <span class="menu-item-price">5€</span>
+        </li>
+        <li class="menu-item" data-cat="beer">
+          <div class="menu-item-info">
+            <h3>Tanker IPA</h3>
+            <p>0.5L <span data-lang="en">draft</span><span data-lang="et">vaadi</span><span data-lang="ru">разливное</span></p>
+          </div>
+          <span class="menu-item-price">5.5€</span>
+        </li>
+        <li class="menu-item" data-cat="beer">
+          <div class="menu-item-info">
+            <h3>Sol</h3>
+            <p>0.33L</p>
+          </div>
+          <span class="menu-item-price">5€</span>
+        </li>
+        <li class="menu-item" data-cat="beer">
+          <div class="menu-item-info">
+            <h3>Bira Moretti</h3>
+            <p>0.33L</p>
+          </div>
+          <span class="menu-item-price">5€</span>
+        </li>
+        <li class="menu-item" data-cat="beer">
+          <div class="menu-item-info">
+            <h3>Ginger Beer</h3>
+            <p>0.33L</p>
+          </div>
+          <span class="menu-item-price">5.5€</span>
+        </li>
+
+        <!-- Spirits -->
+        <li class="menu-item" data-cat="spirits">
+          <div class="menu-item-info">
+            <h3>Whisky + Cola</h3>
+            <p>Jack Daniel's</p>
+          </div>
+          <span class="menu-item-price">8€</span>
+        </li>
+        <li class="menu-item" data-cat="spirits">
+          <div class="menu-item-info">
+            <h3>Jameson + Cola</h3>
+            <p></p>
+          </div>
+          <span class="menu-item-price">8€</span>
+        </li>
+        <li class="menu-item" data-cat="spirits">
+          <div class="menu-item-info">
+            <h3>Rum + Cola</h3>
+            <p></p>
+          </div>
+          <span class="menu-item-price">7€</span>
+        </li>
+        <li class="menu-item" data-cat="spirits">
+          <div class="menu-item-info">
+            <h3>Gin + Tonic</h3>
+            <p>Bombay Sapphire</p>
+          </div>
+          <span class="menu-item-price">8€</span>
+        </li>
+        <li class="menu-item" data-cat="spirits">
+          <div class="menu-item-info">
+            <h3>Vodka + Red Bull</h3>
+            <p></p>
+          </div>
+          <span class="menu-item-price">8€</span>
+        </li>
+        <li class="menu-item" data-cat="spirits">
+          <div class="menu-item-info">
+            <h3>Jägermeister + Cola</h3>
+            <p></p>
+          </div>
+          <span class="menu-item-price">8€</span>
+        </li>
+
+        <!-- Shots -->
+        <li class="menu-item" data-cat="shots">
+          <div class="menu-item-info">
+            <h3>Tequila Blanco</h3>
+            <p><span data-lang="en">Salt, Lime</span><span data-lang="et">Sool, Laim</span><span data-lang="ru">Соль, Лайм</span></p>
+          </div>
+          <span class="menu-item-price">4€</span>
+        </li>
+        <li class="menu-item" data-cat="shots">
+          <div class="menu-item-info">
+            <h3>Jäger</h3>
+            <p>Jägermeister</p>
+          </div>
+          <span class="menu-item-price">4€</span>
+        </li>
+        <li class="menu-item" data-cat="shots">
+          <div class="menu-item-info">
+            <h3>Vodka</h3>
+            <p></p>
+          </div>
+          <span class="menu-item-price">4€</span>
+        </li>
+        <li class="menu-item" data-cat="shots">
+          <div class="menu-item-info">
+            <h3>Fireball</h3>
+            <p>Cinnamon Whisky</p>
+          </div>
+          <span class="menu-item-price">4€</span>
+        </li>
+        <li class="menu-item" data-cat="shots">
+          <div class="menu-item-info">
+            <h3>Jägerbomb</h3>
+            <p>Jägermeister, Red Bull</p>
+          </div>
+          <span class="menu-item-price">6€</span>
+        </li>
+
+        <!-- Wine -->
+        <li class="menu-item" data-cat="wine">
+          <div class="menu-item-info">
+            <h3><span data-lang="en">House Red</span><span data-lang="et">Majapunane</span><span data-lang="ru">Красное домашнее</span></h3>
+            <p><span data-lang="en">Glass / Bottle</span><span data-lang="et">Klaas / Pudel</span><span data-lang="ru">Бокал / Бутылка</span></p>
+          </div>
+          <span class="menu-item-price">5/25€</span>
+        </li>
+        <li class="menu-item" data-cat="wine">
+          <div class="menu-item-info">
+            <h3><span data-lang="en">House White</span><span data-lang="et">Majavalge</span><span data-lang="ru">Белое домашнее</span></h3>
+            <p><span data-lang="en">Glass / Bottle</span><span data-lang="et">Klaas / Pudel</span><span data-lang="ru">Бокал / Бутылка</span></p>
+          </div>
+          <span class="menu-item-price">5/25€</span>
+        </li>
+
+        <!-- Soft -->
+        <li class="menu-item" data-cat="soft">
+          <div class="menu-item-info"><h3>Coca-Cola / Zero</h3><p>0.33L</p></div>
+          <span class="menu-item-price">3€</span>
+        </li>
+        <li class="menu-item" data-cat="soft">
+          <div class="menu-item-info"><h3>Red Bull</h3><p>0.25L</p></div>
+          <span class="menu-item-price">4€</span>
+        </li>
+        <li class="menu-item" data-cat="soft">
+          <div class="menu-item-info">
+            <h3><span data-lang="en">Water</span><span data-lang="et">Vesi</span><span data-lang="ru">Вода</span></h3>
+            <p>0.5L</p>
+          </div>
+          <span class="menu-item-price">2€</span>
+        </li>
+
+      </ul>
+    </div>
+  </article>
+
+  <!-- ============================================================
+       GALLERY PAGE
+       ============================================================ -->
+  <article id="page-gallery" class="page">
+    <div class="section">
+      <header class="section-header">
+        <p class="section-label">
+          <span data-lang="en">The atmosphere</span>
+          <span data-lang="et">Atmosfäär</span>
+          <span data-lang="ru">Атмосфера</span>
+        </p>
+        <h2 class="section-title">
+          <span data-lang="en">Gallery</span>
+          <span data-lang="et">Galerii</span>
+          <span data-lang="ru">Галерея</span>
+        </h2>
+      </header>
+
+      <section class="gallery-grid" aria-label="Photo gallery">
+        <figure class="gallery-item">
+          <div class="gallery-placeholder" role="img" aria-label="Bar interior">
+            🥃
+            <span data-lang="en">Bar</span><span data-lang="et">Baar</span><span data-lang="ru">Бар</span>
+          </div>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-placeholder" role="img" aria-label="Drinks">
+            🍺
+            <span data-lang="en">Drinks</span><span data-lang="et">Joogid</span><span data-lang="ru">Напитки</span>
+          </div>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-placeholder" role="img" aria-label="Crowd">
+            👥
+            <span data-lang="en">Crowd</span><span data-lang="et">Rahvas</span><span data-lang="ru">Публика</span>
+          </div>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-placeholder" role="img" aria-label="Late night">
+            🌙
+            <span data-lang="en">Late Night</span><span data-lang="et">Hilisõhtu</span><span data-lang="ru">Поздняя ночь</span>
+          </div>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-placeholder" role="img" aria-label="Lights">
+            💡
+            <span data-lang="en">Lights</span><span data-lang="et">Tuled</span><span data-lang="ru">Огни</span>
+          </div>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-placeholder" role="img" aria-label="Friends">
+            🍻
+            <span data-lang="en">Friends</span><span data-lang="et">Sõbrad</span><span data-lang="ru">Друзья</span>
+          </div>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-placeholder" role="img" aria-label="Afterparty">
+            🎉
+            <span data-lang="en">Afterparty</span><span data-lang="et">Afterparty</span><span data-lang="ru">Afterparty</span>
+          </div>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-placeholder" role="img" aria-label="Outside">
+            🚪
+            <span data-lang="en">The Door</span><span data-lang="et">Uks</span><span data-lang="ru">Вход</span>
+          </div>
+        </figure>
+      </section>
+
+    </div>
+  </article>
+
+  <!-- ============================================================
+       CONTACT PAGE
+       ============================================================ -->
+  <article id="page-contact" class="page">
+    <div class="section">
+      <header class="section-header">
+        <p class="section-label">
+          <span data-lang="en">Find us</span>
+          <span data-lang="et">Leia meid</span>
+          <span data-lang="ru">Найти нас</span>
+        </p>
+        <h2 class="section-title">
+          <span data-lang="en">Contact</span>
+          <span data-lang="et">Kontakt</span>
+          <span data-lang="ru">Контакт</span>
+        </h2>
+      </header>
+
+      <div class="contact-layout">
+
+        <div>
+          <address class="contact-info-list">
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">📍</div>
+              <div>
+                <h4><span data-lang="en">Address</span><span data-lang="et">Aadress</span><span data-lang="ru">Адрес</span></h4>
+                <p>Sauna 1, Tallinn<br /><span data-lang="en">Estonia</span><span data-lang="et">Eesti</span><span data-lang="ru">Эстония</span></p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">📞</div>
+              <div>
+                <h4><span data-lang="en">Phone</span><span data-lang="et">Telefon</span><span data-lang="ru">Телефон</span></h4>
+                <p><a href="tel:+372" style="color:var(--color-cream);">+372 —</a></p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">✉️</div>
+              <div>
+                <h4><span data-lang="en">Email</span><span data-lang="et">E-post</span><span data-lang="ru">Эл. почта</span></h4>
+                <p><a href="mailto:hello@ruddybaar.ee" style="color:var(--color-cream);">hello@ruddybaar.ee</a></p>
+              </div>
+            </div>
+
+          </address>
+
+          <div style="margin-top:36px;">
+            <h3 style="font-family:var(--font-display); font-size:1.6rem; letter-spacing:2px; color:var(--color-white); margin-bottom:16px;">
+              <span data-lang="en">Opening Hours</span>
+              <span data-lang="et">Lahtiolekuajad</span>
+              <span data-lang="ru">Часы работы</span>
+            </h3>
+            <table class="hours-table" aria-label="Opening hours">
+              <tbody>
+                <tr data-day="mon">
+                  <td><span data-lang="en">Monday</span><span data-lang="et">Esmaspäev</span><span data-lang="ru">Понедельник</span></td>
+                  <td><span data-lang="en">Closed</span><span data-lang="et">Suletud</span><span data-lang="ru">Закрыто</span></td>
+                </tr>
+                <tr data-day="tue">
+                  <td><span data-lang="en">Tuesday</span><span data-lang="et">Teisipäev</span><span data-lang="ru">Вторник</span></td>
+                  <td>21:00 – 03:00</td>
+                </tr>
+                <tr data-day="wed">
+                  <td><span data-lang="en">Wednesday</span><span data-lang="et">Kolmapäev</span><span data-lang="ru">Среда</span></td>
+                  <td>21:00 – 03:00</td>
+                </tr>
+                <tr data-day="thu">
+                  <td><span data-lang="en">Thursday</span><span data-lang="et">Neljapäev</span><span data-lang="ru">Четверг</span></td>
+                  <td>21:00 – 04:00</td>
+                </tr>
+                <tr data-day="fri">
+                  <td><span data-lang="en">Friday</span><span data-lang="et">Reede</span><span data-lang="ru">Пятница</span></td>
+                  <td>21:00 – 05:00</td>
+                </tr>
+                <tr data-day="sat">
+                  <td><span data-lang="en">Saturday</span><span data-lang="et">Laupäev</span><span data-lang="ru">Суббота</span></td>
+                  <td>21:00 – 05:00</td>
+                </tr>
+                <tr data-day="sun">
+                  <td><span data-lang="en">Sunday</span><span data-lang="et">Pühapäev</span><span data-lang="ru">Воскресенье</span></td>
+                  <td><span data-lang="en">Closed</span><span data-lang="et">Suletud</span><span data-lang="ru">Закрыто</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-family:var(--font-display); font-size:1.6rem; letter-spacing:2px; color:var(--color-white); margin-bottom:24px;">
+            <span data-lang="en">Send a Message</span>
+            <span data-lang="et">Saada sõnum</span>
+            <span data-lang="ru">Написать нам</span>
+          </h3>
+
+          <form class="contact-form" id="contact-form" action="" method="POST" novalidate>
+
+            <div class="form-group">
+              <label for="name">
+                <span data-lang="en">Your Name</span>
+                <span data-lang="et">Teie nimi</span>
+                <span data-lang="ru">Ваше имя</span>
+              </label>
+              <input type="text" id="name" name="name" required placeholder="—" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="—" />
+            </div>
+
+            <div class="form-group">
+              <label for="event-type">
+                <span data-lang="en">Subject</span>
+                <span data-lang="et">Teema</span>
+                <span data-lang="ru">Тема</span>
+              </label>
+              <select id="event-type" name="event-type">
+                <option value="general">
+                  <span data-lang="en">General enquiry</span>
+                  <span data-lang="et">Üldine päring</span>
+                  <span data-lang="ru">Общий вопрос</span>
+                </option>
+                <option value="private">
+                  <span data-lang="en">Private event / buyout</span>
+                  <span data-lang="et">Eraüritus / rent</span>
+                  <span data-lang="ru">Частное мероприятие / аренда</span>
+                </option>
+                <option value="other">
+                  <span data-lang="en">Other</span>
+                  <span data-lang="et">Muu</span>
+                  <span data-lang="ru">Другое</span>
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">
+                <span data-lang="en">Message</span>
+                <span data-lang="et">Sõnum</span>
+                <span data-lang="ru">Сообщение</span>
+              </label>
+              <textarea id="message" name="message" placeholder="—"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+              <span data-lang="en">Send Message</span>
+              <span data-lang="et">Saada sõnum</span>
+              <span data-lang="ru">Отправить</span>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </article>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-logo">Ruddy <span>Baar</span></p>
+      <p class="footer-tagline">
+        after midnight, every night &nbsp;·&nbsp;
+        <span data-lang="en">Sauna 1, Tallinn</span>
+        <span data-lang="et">Sauna 1, Tallinn</span>
+        <span data-lang="ru">Sauna 1, Таллин</span>
+      </p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home" data-page="home" onclick="showPage('home'); return false;">
+          <span data-lang="en">Home</span><span data-lang="et">Avaleht</span><span data-lang="ru">Главная</span>
+        </a>
+        <a href="#menu" data-page="menu" onclick="showPage('menu'); return false;">
+          <span data-lang="en">Menu</span><span data-lang="et">Menüü</span><span data-lang="ru">Меню</span>
+        </a>
+        <a href="#gallery" data-page="gallery" onclick="showPage('gallery'); return false;">
+          <span data-lang="en">Gallery</span><span data-lang="et">Galerii</span><span data-lang="ru">Галерея</span>
+        </a>
+        <a href="#contact" data-page="contact" onclick="showPage('contact'); return false;">
+          <span data-lang="en">Contact</span><span data-lang="et">Kontakt</span><span data-lang="ru">Контакт</span>
+        </a>
+      </nav>
+      <p class="footer-copy">
+        © <span id="year"></span> Ruddy Baar Tallinn.
+        <span data-lang="en">All rights reserved.</span>
+        <span data-lang="et">Kõik õigused kaitstud.</span>
+        <span data-lang="ru">Все права защищены.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
