@@ -7,7 +7,7 @@ A trilingual (English / Estonian / Russian) website for Ruddy Baar at Sauna 1, T
 ## Project Structure
 
 ```
-ruddy_baar/
+sauna_site/
 ├── index.html        ← Single entry point (all 4 pages inside)
 ├── css/
 │   └── style.css     ← Dark amber theme, all styles
